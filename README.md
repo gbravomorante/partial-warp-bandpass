@@ -15,8 +15,10 @@ looking "rougher" or "smoother", but which part of that roughness actually chang
 
 The answer turned out to be **scale**. Decomposing each surface's deformation into partial
 warps, from the broadest bend to the finest ripple, and summing the bending energy over a band
-of them, gave a correlation with age that **peaked sharply for the first seven partial warps**
-(r = −0.648 on 188 right-side surfaces under 50, from a sample of 440 scans). The age signal is a
+of them, gave a correlation with age that **peaked for the first seven partial warps**. Re-run on the
+published data, that band gives r = −0.527 on the left side (the paper: −0.51 / −0.521) and a
+weaker −0.460 on the right (the paper: −0.544 / −0.648); the reasons are under
+[Re-running the 2021 analysis](#re-running-the-2021-analysis-on-the-published-data). The age signal is a
 flattening at large scales, not reduced roughness as such; the fine scales mostly add noise.
 
 ![Band search and lowpass energy against age on simulated surfaces](docs/img/bandpass.png)
